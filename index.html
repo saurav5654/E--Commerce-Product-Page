@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>E-commerce product page</title>
+  <link rel="stylesheet" href="style.css"> <!-- Link to your stylesheet -->
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body> 
+  <header class="main-header">
+    <nav class="navbar">
+      <a href="#" class="logo">Sneaker Company</a>
+      <ul class="nav-links">
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="user-actions">
+      <button class="cart-icon" aria-label="Shopping Cart">
+        <img src="./images/icon-cart.svg" alt="Cart">
+        <span class="cart-count">0</span>
+      </button>
+      <img src="./images/image-avatar.png" alt="User Avatar" class="avatar">
+    </div>
+  </header>
+
+  <main class="product-page-container">
+    <section class="product-gallery">
+      <div class="main-product-image">
+        <img src="./images/image-product-1.jpg" alt="Fall Limited Edition Sneakers" class="current-image">
+      </div>
+      <div class="thumbnail-gallery">
+        <img src="./images/image-product-1-thumbnail.jpg" alt="Sneaker thumbnail 1" class="thumbnail active">
+        <img src="./images/image-product-2-thumbnail.jpg" alt="Sneaker thumbnail 2" class="thumbnail">
+        <img src="./images/image-product-3-thumbnail.jpg" alt="Sneaker thumbnail 3" class="thumbnail">
+        <img src="./images/image-product-4-thumbnail.jpg" alt="Sneaker thumbnail 4" class="thumbnail">
+      </div>
+    </section>
+
+    <section class="product-details">
+      <p class="company-name">Sneaker Company</p>
+      <h1 class="product-title">Fall Limited Edition Sneakers</h1>
+      <p class="product-description">
+        These low-profile sneakers are your perfect casual wear companion. Featuring a 
+        durable rubber outer sole, they’ll withstand everything the weather can offer.
+      </p>
+      <div class="price-info">
+        <div class="current-price-wrapper">
+          <span class="current-price">$125.00</span>
+          <span class="discount">50%</span>
+        </div>
+        <span class="original-price">$250.00</span>
+      </div>
+      <div class="add-to-cart-controls">
+        <div class="quantity-selector">
+          <button class="decrement-btn" aria-label="Decrease quantity">-</button>
+          <span class="quantity">0</span>
+          <button class="increment-btn" aria-label="Increase quantity">+</button>
+        </div>
+        <button class="add-to-cart-btn">
+          <img src="./images/icon-cart.svg" alt="Cart icon">
+          Add to cart
+        </button>
+      </div>
+    </section>
+  </main>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
